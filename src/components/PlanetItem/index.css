@@ -1,0 +1,14 @@
+/* Write your CSS here */
+/* Write your CSS here */
+
+.planets-image {
+  width: 35vw;
+}
+.slider-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 30px;
+  color: white;
+}
